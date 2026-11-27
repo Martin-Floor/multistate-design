@@ -1,0 +1,16 @@
+# Replacement SHA-256 digests relative to source revision
+# 9a4f99090d621c09d64fd1a5bd03debf65f2beaa. Other package files retain their
+# reference digests in frozen_core_sha256.txt.
+#
+# _analysis.py: retain distinct score records on the genetic-algorithm reader path.
+# _genetic_code.py: seed validation, selection and mutation guards, score association,
+#                   filtering, and output handling.
+# _xml_protocols.py: optional move-map factory in fullRelax.
+# Source documentation: comments and docstrings in _analysis.py, _genetic_code.py,
+#                       _msd.py, _sequence.py and _state.py.
+8570de70aa6f5190b0c483c1c208ce482b74bfa635c238ad76b09ab4a0acb2d3  multistate_design/_analysis.py
+985a781869e9494a7918bf90cab2b81d5c993bb1da788d2e22118fe3276eee3d  multistate_design/_genetic_code.py
+63ed6723409358aef05e3a78ebc9bea102c95449f0180408e46544f96ba6669a  multistate_design/_msd.py
+f29a18c2870fc997cd2a5de8129acd9e895f8892d10ff3eea685e9967a673a9f  multistate_design/_sequence.py
+666fe113888496ca2ca9c824e213a98df5da4dc534d00dd6368cfc77d8e5b8ce  multistate_design/_state.py
+e421b45e5e5c1ef8815f88ff711f1703575f4a8f5dfdd933d7511e03f5027156  multistate_design/_xml_protocols.py

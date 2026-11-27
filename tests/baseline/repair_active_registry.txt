@@ -1,0 +1,13 @@
+# Active source integrity registry.
+# Supplement frozen_core_sha256.txt with added paths and replacement digests.
+# Replacement digests take precedence over replacement_core_sha256.txt.
+# Unregistered paths and digest mismatches fail the integrity checks.
+
+ADDED    3e89496f2bfd4d426c466e6884eeeb0986102323f04b183c6e277e2cfb19555e  multistate_design/_scorefiles.py
+CHANGED  435867008dd65be538575336c85ef49cc6a05f432b88a305e93fa10c269ec8d5  multistate_design/__init__.py
+CHANGED  b2b6625136eb7cf5fcf3a63ae7a80934c1c529d8795d14827eaf930a437e6354  multistate_design/_analysis.py
+ADDED    c23a3090bdf9feab735363c012c61d5f22613167fcb51e3025e0e30800afc388  multistate_design/_resources.py
+CHANGED  8421310bde175abd4a69b41aa094b7266de2a2d8493949a4a95ed7d70166d45c  multistate_design/_objectives.py
+ADDED    54f56373159d8a75195b0577997326e8c287f9794984f87a97157aa6a9b548dd  multistate_design/_launcher.py
+CHANGED  02946a93173f8a5caed2e61de0b06a687f69a285f83a3104d5ea25f99e42fddb  multistate_design/_genetic_code.py
+CHANGED  65970e163c38a9d5c9a0b1c7464537fe303a60df6ea450219783375213911663  multistate_design/analyse_rosetta.py

@@ -1,0 +1,7 @@
+include .gitignore README.md CHANGELOG.md CITATION.cff LICENSE constraints-tested.txt
+recursive-include docs *.md
+include examples/README.md examples/run_minimal_design.py examples/run_study_style_design.py
+include examples/fixtures/ala6.pdb examples/fixtures/make_fixture.py
+recursive-include tests *.py *.md *.txt
+global-exclude __pycache__ *.py[cod]
+prune examples/output

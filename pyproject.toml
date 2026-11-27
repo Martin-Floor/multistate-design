@@ -1,0 +1,6 @@
+# PEP 517 build metadata. Runtime dependencies and the declared Python
+# version range are specified in setup.py. setuptools is needed for building,
+# not for importing or using the installed package.
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"

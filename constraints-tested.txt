@@ -1,0 +1,22 @@
+# Python dependency versions present in the verified single-state engine run.
+# Use as constraints with: python -m pip install -c constraints-tested.txt .
+# This records an observed environment; a clean installation has not been verified.
+
+numpy==2.1.0
+pandas==2.2.3
+scipy==1.14.1
+biopython==1.84
+setuptools==75.1.0        # as observed in that run; the package no longer
+                          # requires pkg_resources, so no upper bound applies
+
+# Runtime components obtained separately:
+#   CPython        3.12.3
+#   PyRosetta      2025.24+release.8e1e5e54f0
+#   Rosetta        3.14, container image, non-MPI rosetta_scripts.linuxgccrelease
+#   launcher       --parallelization slurm, one task, SLURM_MPI_TYPE=none
+#
+# Automated software-test environment (separate from the engine run):
+#   CPython 3.10.22, numpy 1.26.4, pandas 2.2.2, scipy 1.15.2, biopython 1.88,
+#   pytest 9.2.0, setuptools 84.0.0
+#   PyRosetta stand-in and pkg_resources test shim
+# See docs/INSTALL.md for the scope of these checks.
